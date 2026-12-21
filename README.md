@@ -5,7 +5,7 @@ I developed a weight-tracking app that allows users to create an account, record
 
 ## User-Centered Design
 
-The app includes login, dashboard, weight history, daily weight entry, goal settings, SMS settings, and goal-reached confirmation screens. I used a consistent teal theme, labeled fields, large controls, and descriptive buttons to make tasks easy to follow. The dashboard groups current weight, goal weight, and progress together, while the history grid lets users review and correct entries. These choices supported the main tasks without making users search through unnecessary screens.
+The app includes login, dashboard, weight history, daily weight entry, goal settings, SMS settings, and goal-reached confirmation screens. I used a simplistic teal theme with labeled fields, large controls, and descriptive buttons to make tasks easy to follow. The dashboard groups current weight, goal weight, and progress together, while the history grid lets users review and correct entries. These choices supported the main tasks without making users search through unnecessary screens.
 
 ## Coding Approach
 
